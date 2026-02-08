@@ -1,14 +1,28 @@
-// import static org.junit.jupiter.api.Assertions.assertEquals;
+/*************************************************************
+* Main.java (Takes the place of PrintRectangleDriver.java)
+* John Young
+* ID# 001145530
+* Advanced Java Programming - BCIS 3342 - 021
+* Unit 3 Assigment
+* Due Date: February 9, 2025
+*************************************************************/
 
-// import org.junit.jupiter.api.Test;
-
+//Got it - Thanks. Dr. T 
 public class Main {
   public static void main(String[] args) {
-    System.out.println("Hello world!");
+    PrintRectangle rect = new PrintRectangle();
+    
+    rect.draw();
+    System.out.println("End of program");
   }
-
-  // @Test
-  // void addition() {
-  //     assertEquals(2, 1 + 1);
-  // }
+  
+  /* private static class PrintRectangle {
+    // STUB CLASS
+    private void draw(){
+      // STUB METHOD
+    }
+      System.out.println("In draw");
+    }
+  }
+*/
 }
